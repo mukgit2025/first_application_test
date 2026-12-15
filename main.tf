@@ -2,7 +2,7 @@ resource "aws_s3_bucket" "my_bucket" {
   bucket = "my-mk-18-Jan-2026-bukcet-test-1"
 
   tags = {
-    Name        = "MyBucket"
+    Name        = "MyBucket2"
     Environment = "Dev1"
   }
 }
