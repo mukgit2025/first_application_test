@@ -3,7 +3,7 @@ resource "aws_s3_bucket" "my_bucket" {
 
   tags = {
     Name        = "MyBucket"
-    Environment = "Dev"
+    Environment = "Dev1"
   }
 }
 resource "aws_s3_bucket" "my_bucket_1" {
